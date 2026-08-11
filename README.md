@@ -28,6 +28,8 @@ Microsoft Excel (XLOOKUP, VLOOKUP, nested IF, SUM, AVERAGE, COUNTA, Excel Tables
 
 ## Dashboard
 The dashboard sheet is a single-student report card: enter a Student ID, and it auto-populates the student's name, department, a subject-by-subject score and grade table, a total/average summary, class position, and a teacher's comments box — all driven by the lookup formulas above rather than manual entry.
+<img width="660" height="542" alt="Iotbschool dashboard" src="https://github.com/user-attachments/assets/302a23d2-3eb3-4104-8787-8dddbee2a455" />
+
 
 ## Recommendations
 - Introduce targeted Maths support/remediation, since it has both the lowest subject average and the highest fail count.
